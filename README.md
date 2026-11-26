@@ -1,6 +1,6 @@
 # honey-hive-site
 
-Honey Hive / Bal Kovanı – destek ve gizlilik politikası sayfaları (GitHub Pages).
+Honey Hive – destek ve gizlilik politikası sayfaları (GitHub Pages).
 
 - Destek: https://ugurseleci.github.io/honey-hive-site/
 - Gizlilik: https://ugurseleci.github.io/honey-hive-site/privacy.html
